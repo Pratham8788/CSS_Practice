@@ -1,0 +1,501 @@
+/* =========================================
+   SHARED LAYOUT & BASE STYLES
+   ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.five-buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(170px, 240px));
+  grid-template-rows: auto auto auto;
+  gap: 56px 36px;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  max-width: 860px;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 48px 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================================
+   PARTITION 1: TOP-LEFT BUTTON (ZacharyCrespin)
+   ========================================= */
+.button1 {
+  grid-column: 1;
+  grid-row: 1;
+  transition: all 0.5s;
+  font-size: 17px;
+  padding: 1ch 2ch;
+  background-color: white;
+  color: #000;
+  cursor: pointer;
+  border: none;
+  border-radius: 2px;
+  box-shadow:
+    2px 2px 0px hsl(0, 0%, 90%),
+    4px 4px 0px hsl(0, 0%, 80%),
+    6px 6px 0px hsl(0, 0%, 70%),
+    8px 8px 0px hsl(0, 0%, 60%),
+    10px 10px 0px hsl(0, 0%, 50%),
+    12px 12px 0px hsl(0, 0%, 40%),
+    14px 14px 0px hsl(0, 0%, 30%),
+    16px 16px 0px hsl(0, 0%, 20%),
+    18px 18px 0px hsl(0, 0%, 10%);
+}
+
+.button1:hover {
+  background-color: hsl(0, 0%, 50%);
+  color: #fff;
+  box-shadow: none;
+}
+
+/* =========================================
+   PARTITION 2: TOP-RIGHT BUTTON (0xnihilism Brutalist)
+   ========================================= */
+.button2 {
+  grid-column: 3;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  width: 169px;
+  height: 60px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  border: 3px solid #fff;
+  outline: 3px solid #000;
+  box-shadow: 6px 6px 0 #00a4ef;
+  transition: all 0.1s ease-out;
+  padding: 0 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.button2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  z-index: 1;
+  transition: none;
+  opacity: 0;
+}
+
+@keyframes btn2-slide {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.button2:hover::before {
+  opacity: 1;
+  animation: btn2-slide 2s infinite;
+}
+
+.button2:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 10px 10px 0 #000;
+  background-color: #000;
+  color: #fff;
+}
+
+.button2:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0 #00a4ef;
+  background-color: #fff;
+  color: #000;
+  border-color: #000;
+}
+
+.button2 .ms-logo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  width: 26px;
+  height: 26px;
+  margin-right: 8px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease-out;
+  position: relative;
+  z-index: 1;
+}
+
+.button2:hover .ms-logo {
+  transform: rotate(-10deg) scale(1.1);
+}
+
+.button2:active .ms-logo {
+  transform: rotate(10deg) scale(0.9);
+}
+
+.button2 .ms-logo-square {
+  width: 100%;
+  height: 100%;
+}
+
+.button2 .ms-logo-square:nth-child(1) {
+  background-color: #f25022;
+}
+
+.button2 .ms-logo-square:nth-child(2) {
+  background-color: #7fba00;
+}
+
+.button2 .ms-logo-square:nth-child(3) {
+  background-color: #00a4ef;
+}
+
+.button2 .ms-logo-square:nth-child(4) {
+  background-color: #ffb900;
+}
+
+.button2 .button-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  transition: transform 0.2s ease-out;
+  position: relative;
+  z-index: 1;
+}
+
+.button2    :hover .button-text {
+  transform: skew(-5deg);
+}
+
+.button2:active .button-text {
+  transform: skew(5deg);
+}
+
+.button2 .button-text span:first-child {
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.button2 .button-text span:last-child {
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   PARTITION 3: CENTER BUTTON (barisdogansutcu)
+   ========================================= */
+.button3 {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  position: relative;
+  padding: 0 20px;
+  font-size: 18px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 0;
+  box-shadow: hsl(210deg 87% 36%) 0px 7px 0px 0px;
+  background-color: hsl(210deg 100% 44%);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 31ms cubic-bezier(.5, .7, .4, 1);
+}
+
+.button3::before {
+  content: attr(alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  inset: 0;
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 4px;
+  opacity: 1;
+}
+
+.button3:active {
+  box-shadow: none;
+  transform: translateY(7px);
+  transition: 35ms cubic-bezier(.5, .7, .4, 1);
+}
+
+.button3:hover::before {
+  transition: all 0s;
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+.button3 i {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  font-style: normal;
+  transition: all 2s ease;
+  transform: translateY(-20px);
+  opacity: 0;
+}
+
+.button3:hover i {
+  transition: all 0.2s ease;
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+.button3:hover i:nth-child(1) {
+  transition-delay: 0.045s;
+}
+
+.button3:hover i:nth-child(2) {
+  transition-delay: calc(0.045s * 3);
+}
+
+.button3:hover i:nth-child(3) {
+  transition-delay: calc(0.045s * 4);
+}
+
+.button3:hover i:nth-child(4) {
+  transition-delay: calc(0.045s * 5);
+}
+
+.button3:hover i:nth-child(6) {
+  transition-delay: calc(0.045s * 6);
+}
+
+.button3:hover i:nth-child(7) {
+  transition-delay: calc(0.045s * 7);
+}
+
+/* =========================================
+   PARTITION 4: BOTTOM-LEFT BUTTON (doniaskima .btn-12)
+   ========================================= */
+.button4 {
+  grid-column: 1;
+  grid-row: 3;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-appearance: button;
+  background-color: #000;
+  background-image: none;
+  color: #fff;
+  cursor: pointer;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif;
+  font-size: 100%;
+  font-weight: 900;
+  line-height: 1.5;
+  margin: 0;
+  -webkit-mask-image: -webkit-radial-gradient(#000, #fff);
+  text-transform: uppercase;
+  border-radius: 99rem;
+  border: 2px solid #000;
+  overflow: hidden;
+  padding: 0.8rem 3rem;
+  position: relative;
+  z-index: 0;
+}
+
+.button4,
+.button4 *,
+.button4::after,
+.button4::before {
+  box-sizing: border-box;
+}
+
+.button4:disabled {
+  cursor: default;
+}
+
+.button4 span {
+  mix-blend-mode: difference;
+  position: relative;
+  z-index: 2;
+}
+
+.button4::after,
+.button4::before {
+  background: linear-gradient(
+    90deg,
+    #fff 25%,
+    transparent 0,
+    transparent 50%,
+    #fff 0,
+    #fff 75%,
+    transparent 0
+  );
+  content: "";
+  inset: 0;
+  position: absolute;
+  transform: translateY(var(--progress, 100%));
+  transition: transform 0.2s ease;
+  z-index: 1;
+}
+
+.button4::after {
+  --progress: -100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0,
+    transparent 25%,
+    #fff 0,
+    #fff 50%,
+    transparent 0,
+    transparent 75%,
+    #fff 0
+  );
+}
+
+.button4:hover::after,
+.button4:hover::before {
+  --progress: 0;
+}
+
+/* =========================================
+   PARTITION 5: BOTTOM-RIGHT BUTTON (namecho Glitch)
+   ========================================= */
+.button5,
+.button5::after {
+  grid-column: 3;
+  grid-row: 3;
+  padding: 16px 20px;
+  font-size: 18px;
+  background: linear-gradient(45deg, transparent 5%, #ff013c 5%);
+  border: 0;
+  color: #fff;
+  letter-spacing: 3px;
+  line-height: 1;
+  box-shadow: 6px 0px 0px #00e6f6;
+  outline: transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+.button5::after {
+  --slice-0: inset(50% 50% 50% 50%);
+  --slice-1: inset(80% -6px 0 0);
+  --slice-2: inset(50% -6px 30% 0);
+  --slice-3: inset(10% -6px 85% 0);
+  --slice-4: inset(40% -6px 43% 0);
+  --slice-5: inset(80% -6px 5% 0);
+  content: "HOVER ME";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, transparent 3%, #00e6f6 3%, #00e6f6 5%, #ff013c 5%);
+  text-shadow: -3px -3px 0px #f8f005, 3px 3px 0px #00e6f6;
+  clip-path: var(--slice-0);
+}
+
+.button5:hover::after {
+  animation: 1s btn5-glitch;
+  animation-timing-function: steps(2, end);
+}
+
+@keyframes btn5-glitch {
+  0% {
+    clip-path: var(--slice-1);
+    transform: translate(-20px, -10px);
+  }
+  10% {
+    clip-path: var(--slice-3);
+    transform: translate(10px, 10px);
+  }
+  20% {
+    clip-path: var(--slice-1);
+    transform: translate(-10px, 10px);
+  }
+  30% {
+    clip-path: var(--slice-3);
+    transform: translate(0px, 5px);
+  }
+  40% {
+    clip-path: var(--slice-2);
+    transform: translate(-5px, 0px);
+  }
+  50% {
+    clip-path: var(--slice-3);
+    transform: translate(5px, 0px);
+  }
+  60% {
+    clip-path: var(--slice-4);
+    transform: translate(5px, 10px);
+  }
+  70% {
+    clip-path: var(--slice-2);
+    transform: translate(-10px, 10px);
+  }
+  80% {
+    clip-path: var(--slice-5);
+    transform: translate(20px, -10px);
+  }
+  90% {
+    clip-path: var(--slice-1);
+    transform: translate(-10px, 0px);
+  }
+  100% {
+    clip-path: var(--slice-1);
+    transform: translate(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINT
+   ========================================= */
+@media (max-width: 700px) {
+  .five-buttons-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 28px 20px;
+    padding: 32px 20px;
+  }
+
+  .btn-top-left,
+  .btn-top-right,
+  .btn-center,
+  .btn-bottom-left,
+  .btn-bottom-right {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .btn-center {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile & Product Cards</title>
+  <link rel="stylesheet" href="Card.css">
+</head>
+<body>
+
+  <div class="cards-container">
+
+    <!-- ====================
+         1. PROFILE CARD
+         ==================== -->
+    <div class="card profile-card">
+      <div class="profile-banner"></div>
+      <div class="profile-avatar">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Profile Picture">
+      </div>
+      
+      <div class="profile-info">
+        <h2 class="profile-name">Sarah Jenkins</h2>
+        <p class="profile-role">Senior UI/UX Designer</p>
+        <p class="profile-bio">Passionate about creating clean, user-friendly interfaces and accessible web experiences.</p>
+        
+        <div class="profile-stats">
+          <div class="stat">
+            <span class="stat-value">142</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">12.4k</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">890</span>
+            <span class="stat-label">Following</span>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button class="btn btn-primary">Follow</button>
+          <button class="btn btn-outline">Message</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================
+         2. PRODUCT CARD
+         ==================== -->
+    <div class="card product-card">
+      <div class="product-image">
+        <span class="product-badge">New</span>
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" alt="Wireless Headphones">
+      </div>
+
+      <div class="product-info">
+        <span class="product-category">Audio & Tech</span>
+        <h3 class="product-title">Studio Pro Wireless Headphones</h3>
+        <p class="product-desc">Active noise cancellation with 40-hour battery life and spatial audio support.</p>
+        
+        <div class="product-footer">
+          <div class="product-price">
+            <span class="current-price">$199.00</span>
+            <span class="old-price">$249.00</span>
+          </div>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sidebar & Main Content Layout</title>
+  <link rel="stylesheet" href="sidebar_main.css">
+</head>
+<body>
+
+  <div class="app-layout">
+    <!-- Pure CSS Mobile Toggle Checkbox -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle">
+
+    <!-- ====================
+         1. SIDEBAR
+         ==================== -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <a href="#" class="sidebar-logo">BrandName</a>
+        <label for="sidebar-toggle" class="close-btn">×</label>
+      </div>
+
+      <nav class="sidebar-nav">
+        <span class="nav-section-title">Main Menu</span>
+        <ul class="sidebar-list">
+          <li><a href="#" class="sidebar-link active">Dashboard</a></li>
+          <li><a href="#" class="sidebar-link">Analytics</a></li>
+          <li><a href="#" class="sidebar-link">Products</a></li>
+          <li><a href="#" class="sidebar-link">Customers</a></li>
+        </ul>
+
+        <span class="nav-section-title">Preferences</span>
+        <ul class="sidebar-list">
+          <li><a href="#" class="sidebar-link">Messages</a></li>
+          <li><a href="#" class="sidebar-link">Settings</a></li>
+          <li><a href="#" class="sidebar-link">Help Center</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-mini-profile">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="User">
+          <div>
+            <p class="user-name">Sarah Jenkins</p>
+            <p class="user-role">Admin</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================
+         2. MAIN CONTENT
+         ==================== -->
+    <div class="main-wrapper">
+      <!-- Top Header Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <label for="sidebar-toggle" class="menu-btn">☰</label>
+          <h1 class="page-title">Dashboard Overview</h1>
+        </div>
+        <button class="btn-primary">+ New Project</button>
+      </header>
+
+      <!-- Main Body Content -->
+      <main class="main-content">
+        <!-- Summary Stats Row -->
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-title">Total Revenue</span>
+            <h2 class="stat-number">$24,560</h2>
+            <span class="stat-trend positive">+12.5% from last month</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-title">Active Users</span>
+            <h2 class="stat-number">1,420</h2>
+            <span class="stat-trend positive">+8.2% from last month</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-title">Pending Orders</span>
+            <h2 class="stat-number">38</h2>
+            <span class="stat-trend neutral">Updated just now</span>
+          </div>
+        </div>
+
+        <!-- Primary Content Card -->
+        <section class="content-card">
+          <h2>Recent Activity</h2>
+          <p>
+            This is your main content area. You can easily place your Profile Cards, Product Cards, data tables, or forms right inside this flexible container.
+          </p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>
